@@ -32,7 +32,7 @@ xmlns="http://www.w3.org/2000/svg">
       font-family="Arial, sans-serif"
       font-size="24"
       font-weight="bold">
-  700
+  701
 </text>
 
 <text x="180" y="108"
@@ -47,7 +47,7 @@ xmlns="http://www.w3.org/2000/svg">
       font-family="Arial, sans-serif"
       font-size="24"
       font-weight="bold">
-  267
+  268
 </text>
 
 <text x="280" y="108"
@@ -84,7 +84,7 @@ xmlns="http://www.w3.org/2000/svg">
       fill="#8b949e"
       font-family="Arial, sans-serif"
       font-size="12">
-  Ranking: 103,361
+  Ranking: 103,042
 </text>
 
 </svg>
